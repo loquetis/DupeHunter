@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a problem with DupeHunter
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not use this form for security vulnerabilities; see the security policy instead.
+  - type: input
+    id: version
+    attributes:
+      label: DupeHunter version
+      description: Shown in the app or in README.md / version_info.txt. Current source version is 1.0.0.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: OS / platform
+      options:
+        - Windows 11
+        - Windows 10
+        - Other Windows
+        - Linux (tests only)
+        - macOS (tests only)
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: OS version
+      description: For example Windows 11 24H2, or the distro and version used for tests.
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How are you running DupeHunter?
+      options:
+        - DupeHunter.exe (packaged build)
+        - python launcher.py (from source)
+        - Tests only
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include folders scanned, whether near-duplicate photo matching was on, and any Similarity / minimum size settings.
+      placeholder: |
+        1. Start DupeHunter
+        2. Add folder ...
+        3. Scan
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / screenshots
+      description: Paste relevant lines from `%APPDATA%\DupeHunter\dupehunter.log` (or `$DUPEHUNTER_DATA`) and attach screenshots if they help. Remove personal file paths if needed.
+      render: shell
+    validations:
+      required: false

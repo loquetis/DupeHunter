@@ -21,3 +21,7 @@ Finds duplicate files and near-duplicate photos on Windows and sends the ones yo
 
 ## Limitations
 Windows only for the Recycle Bin move (on other OSes tests use a fake trash). Near-duplicate matching is for photos (jpg/png/webp/bmp/gif/tiff/HEIC), not video. Not code-signed, so SmartScreen may warn.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
