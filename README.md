@@ -25,3 +25,7 @@ Windows only for the Recycle Bin move (on other OSes tests use a fake trash). Ne
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
